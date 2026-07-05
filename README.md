@@ -1,6 +1,8 @@
 # Acquisition Listings Monitor
 
-Automated competitive intelligence tool that scrapes UK business-for-sale marketplaces, identifies new listings, and enriches them with Companies House data.
+Automated competitive intelligence tool for finding high-intent sellers: business owners who have already listed for sale on a broker site. These are not cold leads - they have already decided to sell. The edge is speed: spotting them before the listing broker closes the deal.
+
+Scrapes UK business-for-sale marketplaces, identifies new listings, and enriches them with Companies House data.
 
 ## What it does
 
