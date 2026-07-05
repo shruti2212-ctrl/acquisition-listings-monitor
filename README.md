@@ -44,6 +44,15 @@ python3 run.py --dry-run
 python3 run.py --source daltons
 ```
 
+## Sources investigated but not viable
+
+| Site | Reason |
+|------|--------|
+| BusinessesForSale.com | Cloudflare bot protection blocks all access |
+| Flippa | Cloudflare blocks even headless browsers |
+| Rightmove Commercial | Property-focused, no turnover data |
+| Christie & Co | JavaScript SPA, no accessible API |
+
 ## How identification works
 
 Most business-for-sale listings are anonymous. The tool scrapes each listing's detail page looking for:
